@@ -5,26 +5,26 @@ By the way, there's a running version of the game on my web space: <http://booka
 Block types:
 * Producers
     - [[Stick Maker]]
-    - Gravel Maker
+    - [[Gravel Maker]]
 * Conversion blocks
-    - Flint filter
-    - Stone block
-    - Crushed stone
-    - Copper filter
+    - [[Flint filter]]
+    - [[Stone block]]
+    - [[Crushed stone]]
+    - [[Copper filter]]
 * Tools
-    - Wood Shovel
-    - Flint Shovel
-    - Flint Axe
-    - Flint Pickaxe
-    - Flint Hammer
-    - Stone Furnace
-    - Copper Shovel
-    - Copper Axe
-    - Copper Pickaxe
-    - Copper Saw
-    - Copper Chisel
-    - Copper Hammer
-    - Copper Screwdriver
+    - [[Wood Shovel]]
+    - [[Flint Shovel]]
+    - [[Flint Axe]]
+    - [[Flint Pickaxe]]
+    - [[Flint Hammer]]
+    - [[Stone Furnace]]
+    - [[Copper Shovel]]
+    - [[Copper Axe]]
+    - [[Copper Pickaxe]]
+    - [[Copper Saw]]
+    - [[Copper Chisel]]
+    - [[Copper Hammer]]
+    - [[Copper Screwdriver]]
 
 Currently built is up to producing 3 flint tools: shovel, pickaxe and axe. Once you build your first flint pickaxe, stone blocks will unlock.
 
