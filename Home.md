@@ -4,7 +4,7 @@ By the way, there's a running version of the game on my web space: <http://booka
 
 Block types:
 * Producers
-    - Stick Maker
+    - [[Stick Maker]]
     - Gravel Maker
 * Conversion blocks
     - Flint filter
