@@ -3,13 +3,12 @@ Factory Idle style game, that doesn't yet have a name. Combine basic resources t
 By the way, there's a running version of the game on my web space: <http://bookalong.x10host.com/idlegame/> Enjoy!
 
 Block types:
-* Producers
+* Production blocks
     - [[Stick Maker]]
     - [[Gravel Maker]]
 * Conversion blocks
     - [[Flint filter]]
     - [[Stone block]]
-    - [[Crushed stone]]
     - [[Copper filter]]
 * Tools
     - [[Wood Shovel]]
