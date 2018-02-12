@@ -2,6 +2,8 @@ Factory Idle style game, that doesn't yet have a name. Combine basic resources t
 
 By the way, there's a running version of the game on my web space: <http://bookalong.x10host.com/idlegame/> Enjoy!
 
+We have a whole lot we want to do, and a good portion already planned out, but not a lot actually built yet.  Lots of work to do here still.  This list of items will keep growing as we add more blocks (and complexity).
+
 Block types:
 * Production blocks
     - [[Stick Maker]]
