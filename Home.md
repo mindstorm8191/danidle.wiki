@@ -1,4 +1,4 @@
-Factory Idle style game, that doesn't yet have a name. Combine basic resources to get more advanced resources, and climb up the tech ladder.
+An idle-style game where you combine basic resources to get more advanced resources, and climb up the tech ladder.  Players start with nothing but sticks and 4 workers. If you're lost, try out [[Getting Started]] guide.
 
 By the way, there's a running version of the game on my web space: <http://bookalong.x10host.com/danidle/> Enjoy!
 
