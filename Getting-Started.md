@@ -20,3 +20,5 @@ Now that we have a hunting post, let's go ahead and place one down.  It doesn't 
 Next to your hunting post, you will need to place down a campfire.  The campfire requires sticks as fuel input, so place a stick maker down next to the campfire.
 
 Now, we need to begin discussing block priority.  With your 4 workers, you can only complete 4 tasks per 'game tick' (aka 1 second).  Once your 4 workers have work, you can't get anything else accomplished.  This isn't a fixed limit, however.  If any of your other, working, blocks runs out of work, the other non-working blocks will then have a free worker to use. You can also remedy this issue by getting more workers (we're working on this! but we need more food to feed them) to get more done at a time.
+
+You'll probably notice that the stick maker you just placed is not working.  Because it was the last block placed, it has the highest-valued priority (making it last to do any work). This is alright for some blocks, but for the campfire we need to keep its fuel flowing or it will go out. Fortunately, changing a block's priority level is easy; just use the arrows by the priority value on the right.
